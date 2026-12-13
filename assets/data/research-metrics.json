@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:29:38.005Z",
+  "updatedAt": "2026-12-13T17:58:13.934Z",
   "sources": {
     "citations": "Google Scholar",
     "stars": "GitHub",
@@ -7,7 +7,7 @@
   },
   "projects": {
     "embodiedsmith": {
-      "citations": 11
+      "citations": 13
     },
     "geolam": {
       "citations": 1,
@@ -20,26 +20,26 @@
       "downloads": 0
     },
     "xiaomi-robotics-1": {
-      "citations": 86,
-      "stars": 776,
-      "downloads": 758
+      "citations": 101,
+      "stars": 775,
+      "downloads": 881
     },
     "action-images": {
-      "citations": 15,
+      "citations": 16,
       "stars": 74,
-      "downloads": 17
+      "downloads": 14
     },
     "xiaomi-robotics-0": {
-      "citations": 99,
+      "citations": 110,
       "stars": 667,
-      "downloads": 2234
+      "downloads": 2226
     },
     "primitive-world-models": {
       "citations": 9,
       "stars": 0
     },
     "tesseract": {
-      "citations": 175,
+      "citations": 178,
       "stars": 413,
       "downloads": 0
     }
