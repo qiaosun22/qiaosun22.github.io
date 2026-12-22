@@ -5,6 +5,12 @@ const homepagePath = new URL("../index.html", import.meta.url);
 const scholarId = "wEoImc8AAAAJ";
 const huggingFaceEndpoint = process.env.HF_ENDPOINT || "https://huggingface.co";
 const projects = {
+  "levels-of-embodied-intelligence": {
+    scholarTitles: [
+      "levels of embodied intelligence: a vision and roadmap toward self-evolving robots",
+    ],
+    repository: "Roban-AI/levels-of-embodied-intelligence",
+  },
   embodiedsmith: {
     scholarTitles: [
       "embodiedsmith: scaling embodied data through recursive self-improvement flywheel in simulation",

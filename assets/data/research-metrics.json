@@ -1,36 +1,40 @@
 {
-  "updatedAt": "2026-12-22T10:27:11.576Z",
+  "updatedAt": "2026-12-22T14:11:11.484Z",
   "sources": {
     "citations": "Google Scholar",
     "stars": "GitHub",
     "downloads": "Hugging Face (last 30 days)"
   },
   "projects": {
+    "levels-of-embodied-intelligence": {
+      "citations": 2,
+      "stars": 19
+    },
     "embodiedsmith": {
-      "citations": 13
+      "citations": 16
     },
     "geolam": {
-      "citations": 1,
+      "citations": 3,
       "stars": 5,
       "downloads": 0
     },
     "4d-wam": {
-      "citations": 53,
+      "citations": 60,
       "stars": 25,
       "downloads": 0
     },
     "xiaomi-robotics-1": {
-      "citations": 101,
+      "citations": 111,
       "stars": 782,
-      "downloads": 889
+      "downloads": 907
     },
     "action-images": {
-      "citations": 16,
+      "citations": 18,
       "stars": 74,
       "downloads": 7
     },
     "xiaomi-robotics-0": {
-      "citations": 110,
+      "citations": 116,
       "stars": 669,
       "downloads": 2132
     },
@@ -39,7 +43,7 @@
       "stars": 0
     },
     "tesseract": {
-      "citations": 178,
+      "citations": 180,
       "stars": 413,
       "downloads": 0
     }
