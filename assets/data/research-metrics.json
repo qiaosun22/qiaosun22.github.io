@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:37:48.199Z",
+  "updatedAt": "2026-12-25T01:56:36.973Z",
   "sources": {
     "citations": "Google Scholar",
     "stars": "GitHub",
@@ -19,23 +19,23 @@
       "downloads": 0
     },
     "4d-wam": {
-      "citations": 60,
+      "citations": 62,
       "stars": 25,
       "downloads": 0
     },
     "xiaomi-robotics-1": {
-      "citations": 111,
-      "stars": 783,
-      "downloads": 921
+      "citations": 115,
+      "stars": 784,
+      "downloads": 922
     },
     "action-images": {
-      "citations": 18,
+      "citations": 20,
       "stars": 75,
       "downloads": 7
     },
     "xiaomi-robotics-0": {
-      "citations": 116,
-      "stars": 669,
+      "citations": 118,
+      "stars": 670,
       "downloads": 2146
     },
     "primitive-world-models": {
@@ -43,8 +43,8 @@
       "stars": 0
     },
     "tesseract": {
-      "citations": 180,
-      "stars": 413,
+      "citations": 185,
+      "stars": 414,
       "downloads": 0
     }
   }
