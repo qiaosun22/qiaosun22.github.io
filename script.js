@@ -99,6 +99,13 @@ window.addEventListener("scroll", () => {
   handleNavigationScroll();
 });
 
+// Recalculate visibility and the active section after responsive viewport changes.
+window.addEventListener("resize", () => {
+  handleHeaderScroll();
+  handleListScroll();
+  handleNavigationScroll();
+});
+
 // 初始化检查
 handleHeaderScroll();
 handleListScroll();
