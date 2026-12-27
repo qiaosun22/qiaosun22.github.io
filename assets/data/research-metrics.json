@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:15:31.629Z",
+  "updatedAt": "2026-12-27T10:28:48.951Z",
   "sources": {
     "citations": "Google Scholar",
     "stars": "GitHub",
@@ -7,7 +7,7 @@
   },
   "projects": {
     "levels-of-embodied-intelligence": {
-      "citations": 2,
+      "citations": 3,
       "stars": 19
     },
     "embodiedsmith": {
@@ -19,22 +19,22 @@
       "downloads": 0
     },
     "4d-wam": {
-      "citations": 62,
+      "citations": 64,
       "stars": 25,
       "downloads": 0
     },
     "xiaomi-robotics-1": {
-      "citations": 115,
+      "citations": 116,
       "stars": 784,
-      "downloads": 923
+      "downloads": 920
     },
     "action-images": {
-      "citations": 20,
+      "citations": 22,
       "stars": 75,
       "downloads": 7
     },
     "xiaomi-robotics-0": {
-      "citations": 118,
+      "citations": 121,
       "stars": 670,
       "downloads": 2126
     },
