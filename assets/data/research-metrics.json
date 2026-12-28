@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:28:48.951Z",
+  "updatedAt": "2026-12-28T11:49:12.002Z",
   "sources": {
     "citations": "Google Scholar",
     "stars": "GitHub",
@@ -26,7 +26,7 @@
     "xiaomi-robotics-1": {
       "citations": 116,
       "stars": 784,
-      "downloads": 920
+      "downloads": 911
     },
     "action-images": {
       "citations": 22,
@@ -36,7 +36,7 @@
     "xiaomi-robotics-0": {
       "citations": 121,
       "stars": 670,
-      "downloads": 2126
+      "downloads": 2140
     },
     "primitive-world-models": {
       "citations": 9,
